@@ -1,7 +1,10 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# macOS
+.DS_Store
 
-# dependencies
+# Node
 node_modules/
+npm-debug.log
+yarn-error.log
 
 # Expo
 .expo/
@@ -26,18 +29,12 @@ npm-debug.*
 yarn-debug.*
 yarn-error.*
 
-# macOS
-.DS_Store
-*.pem
-
 # local env files
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
-example
-
-# generated native folders
-/ios
+# Android/iOS folders (since you are using Expo Prebuild)
 /android
+/ios
